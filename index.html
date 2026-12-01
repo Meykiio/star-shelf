@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="robots" content="noindex">
+<meta name="description" content="See any GitHub user's stars sorted onto 10 shelves. Tag repos by project, send them to Claude, share with friends.">
 <title>Star Shelf</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2369dc9e' d='M12 2l2.9 6.2 6.8.7-5.1 4.6 1.4 6.7L12 16.9 6 20.2l1.4-6.7L2.3 8.9l6.8-.7z'/%3E%3C/svg%3E">
 <script>try{var c=localStorage.getItem("ss-theme")||"system";var d=c==="dark"||(c==="system"&&matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.classList.add(d?"dark":"light")}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=mx4opms0">
+<link rel="stylesheet" href="style.css?v=r3">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -46,6 +46,19 @@
   <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h1.97a4 4 0 0 0 3.3-1.7l5.45-8.6a4 4 0 0 1 3.3-1.7H22"/><path d="M2 6h1.97a4 4 0 0 1 3.3 1.7l5.45 8.6a4 4 0 0 0 3.3 1.7H22"/></symbol>
   <symbol id="i-folder" viewBox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></symbol>
   <symbol id="i-archive" viewBox="0 0 24 24"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></symbol>
+  <symbol id="i-film" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></symbol>
+  <symbol id="i-app" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M10 4v4"/><path d="M2 8h20"/><path d="M6 4v4"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m17 8-5-5-5 5"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 13H8"/><path d="M16 17H8"/><path d="M16 13h-2"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></symbol>
+  <symbol id="i-chevrons" viewBox="0 0 24 24"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></symbol>
 </svg>
 
 <div class="sb-scrim" id="scrim"></div>
@@ -53,9 +66,10 @@
   <div class="sb__head">
     <a class="wordmark" href="#all"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><span class="wordmark__name">Star Shelf</span></a>
   </div>
+  <button class="who" id="who" type="button" aria-label="See another person's stars"></button>
   <nav class="sb__nav" id="nav"></nav>
   <div class="sb__foot">
-    <p class="t-xs muted" id="sync">Loading your stars…</p>
+    <p class="t-xs muted sync" id="sync">Loading stars…</p>
     <button class="btn btn--outline btn--sm" id="resync" type="button"><svg class="ic"><use href="#i-refresh"/></svg>Sync now</button>
   </div>
 </aside>
@@ -80,10 +94,20 @@
         <button class="seg__item" type="button" role="radio" aria-checked="false" data-theme="dark" aria-label="Dark"><svg class="ic"><use href="#i-moon"/></svg></button>
         <button class="seg__item" type="button" role="radio" aria-checked="true" data-theme="system" aria-label="Device"><svg class="ic"><use href="#i-monitor"/></svg></button>
       </div>
+      <button class="btn btn--ghost btn--icon" id="more" type="button" aria-label="Backup and share" title="Backup and share"><svg class="ic ic-md"><use href="#i-settings"/></svg></button>
     </div>
   </header>
 
   <main id="main">
+    <section class="hello" id="hello" hidden aria-labelledby="hello-t">
+      <svg class="ic ic-md hello__ic"><use href="#i-users"/></svg>
+      <div class="hello__text"><p class="banner__title" id="hello-t">Sort your own GitHub stars like this</p>
+        <p class="t-sm muted">Type any GitHub username. Stars are sorted onto 10 shelves automatically, and your tags and notes stay in this browser.</p></div>
+      <form class="hello__form" id="hello-form"><label class="sr-only" for="hello-in">GitHub username</label>
+        <input class="input" id="hello-in" placeholder="GitHub username" autocomplete="off" autocapitalize="off" spellcheck="false">
+        <button class="btn btn--primary" type="submit">Open shelf</button></form>
+      <button class="btn btn--ghost btn--icon-sm hello__x" id="hello-x" type="button" aria-label="Hide this"><svg class="ic"><use href="#i-x"/></svg></button>
+    </section>
     <header class="page-head">
       <div class="page-head__text">
         <p class="eyebrow" id="eyebrow">Library</p>
@@ -91,16 +115,22 @@
         <p class="page-head__purpose" id="purpose"></p>
       </div>
       <div class="page-head__actions">
-        <label class="sr-only" for="sort">Sort</label>
+        <a class="btn btn--outline btn--sm" id="listlink" href="#" target="_blank" rel="noopener" hidden><svg class="ic"><use href="#i-external"/></svg>GitHub list</a>
+        <button class="btn btn--outline btn--sm" id="copyview" type="button" title="Copy this view as Markdown for Claude or a coding agent"><svg class="ic"><use href="#i-file"/></svg>Copy for AI</button>
+      </div>
+    </header>
+    <div class="filters" role="group" aria-label="Filters">
+        <label class="sr-only" for="lang">Language</label>
+        <select class="select select--sm" id="lang"></select>
+        <button class="btn btn--outline btn--sm toggle" id="fresh" type="button" aria-pressed="false" title="Hide archived repos and ones not updated in 2 years"><svg class="ic"><use href="#i-pulse"/></svg>Maintained only</button>
+        <span class="filters__end"><label class="sr-only" for="sort">Sort</label>
         <select class="select select--sm" id="sort">
           <option value="starred">Recently starred</option>
           <option value="active">Recently updated</option>
           <option value="popular">Most stars</option>
           <option value="name">Name A to Z</option>
-        </select>
-        <a class="btn btn--outline" id="listlink" href="#" target="_blank" rel="noopener" hidden><svg class="ic"><use href="#i-external"/></svg>GitHub list</a>
-      </div>
-    </header>
+        </select></span>
+    </div>
 
     <section class="gems" id="gems" hidden aria-labelledby="gems-t">
       <div class="gems__head">
@@ -113,9 +143,10 @@
     <div id="results"></div>
     <div class="empty" id="empty" hidden>
       <svg class="ic ic-lg"><use href="#i-search"/></svg>
-      <p class="banner__title">Nothing here</p>
+      <p class="banner__title" id="empty-h">Nothing here</p>
       <p class="t-sm muted" id="empty-t">Try another word or clear the search.</p>
-      <button class="btn btn--outline btn--sm" id="clear-q" type="button">Clear search</button>
+      <div class="row"><button class="btn btn--outline btn--sm" id="clear-q" type="button">Clear search and filters</button>
+      <button class="btn btn--primary btn--sm" id="empty-switch" type="button" hidden>Try another username</button></div>
     </div>
   </main>
 </div>
@@ -125,7 +156,8 @@
   <span class="selbar__n"><b class="num" id="sel-n">0</b> selected</span>
   <button class="btn btn--primary btn--sm" id="sel-claude" type="button"><svg class="ic"><use href="#i-send"/></svg>Send to Claude</button>
   <button class="btn btn--outline btn--sm" id="sel-tag" type="button"><svg class="ic"><use href="#i-tag"/></svg>Tag</button>
-  <button class="btn btn--outline btn--sm" id="sel-share" type="button"><svg class="ic"><use href="#i-message"/></svg>Share</button>
+  <button class="btn btn--outline btn--sm" id="sel-md" type="button"><svg class="ic"><use href="#i-file"/></svg>Copy for AI</button>
+  <button class="btn btn--outline btn--sm hide-sm" id="sel-share" type="button"><svg class="ic"><use href="#i-message"/></svg>Links</button>
   <button class="btn btn--ghost btn--icon-sm" id="sel-clear" type="button" aria-label="Clear selection" title="Clear selection"><svg class="ic"><use href="#i-x"/></svg></button>
 </div>
 
@@ -151,13 +183,13 @@
 <dialog class="float dialog" id="send" aria-labelledby="send-t">
   <form method="dialog"><button class="btn btn--ghost btn--icon-sm dialog__close" value="cancel" aria-label="Close"><svg class="ic"><use href="#i-x"/></svg></button></form>
   <div class="dialog__head"><h2 class="dialog__title" id="send-t">Send to Claude</h2><p class="muted" id="send-sub">1 repo</p></div>
-  <div class="field"><label class="label" for="s-proj">Project</label><input class="input" id="s-proj" list="projects" placeholder="Dirbrk, JOAT store…"><datalist id="projects"></datalist></div>
+  <div class="field"><label class="label" for="s-proj">Project</label><input class="input" id="s-proj" list="projects" placeholder="Project name"><datalist id="projects"></datalist></div>
   <div class="field"><span class="label" id="s-mode-l">Ask Claude to</span>
     <div class="modes" role="radiogroup" aria-labelledby="s-mode-l" id="s-mode">
       <label class="mode"><input type="radio" name="mode" value="research" checked><span><b>Research</b><span class="t-xs muted">Verdict per repo for my project</span></span></label>
       <label class="mode"><input type="radio" name="mode" value="build"><span><b>Use in a build</b><span class="t-xs muted">Integration steps and agent prompt</span></span></label>
       <label class="mode"><input type="radio" name="mode" value="compare"><span><b>Compare</b><span class="t-xs muted">Trade-offs, then one pick</span></span></label>
-      <label class="mode"><input type="radio" name="mode" value="content"><span><b>Video idea</b><span class="t-xs muted">Darija hook and on-screen proof</span></span></label>
+      <label class="mode"><input type="radio" name="mode" value="content"><span><b>Video idea</b><span class="t-xs muted">Hook and on-screen proof</span></span></label>
     </div>
   </div>
   <div class="field"><label class="label" for="s-prompt">Prompt <span class="t-xs muted" style="text-transform:none;letter-spacing:0;font-weight:400">editable</span></label><textarea class="input" id="s-prompt" rows="6"></textarea></div>
@@ -172,13 +204,42 @@
   <form method="dialog"><button class="btn btn--ghost btn--icon-sm dialog__close" value="cancel" aria-label="Close"><svg class="ic"><use href="#i-x"/></svg></button></form>
   <div class="dialog__head"><h2 class="dialog__title" id="tag-t">Tag selected repos</h2><p class="muted">Pick a project or type a new tag.</p></div>
   <div class="row" id="tag-quick"></div>
-  <div class="field"><label class="label" for="tag-in">Tag</label><input class="input" id="tag-in" list="projects" placeholder="Dirbrk"></div>
+  <div class="field"><label class="label" for="tag-in">Tag</label><input class="input" id="tag-in" list="projects" placeholder="Project name" autocomplete="off"></div>
   <div class="dialog__foot"><button class="btn btn--outline" id="tag-cancel" type="button">Cancel</button><button class="btn btn--primary" id="tag-ok" type="button">Add tag</button></div>
+</dialog>
+
+<!-- Switch user -->
+<dialog class="float dialog" id="userdlg" aria-labelledby="u-t">
+  <form method="dialog"><button class="btn btn--ghost btn--icon-sm dialog__close" value="cancel" aria-label="Close"><svg class="ic"><use href="#i-x"/></svg></button></form>
+  <div class="dialog__head"><h2 class="dialog__title" id="u-t">Open someone's shelf</h2><p class="muted">Any GitHub username or profile link. Public stars only.</p></div>
+  <form id="u-form" class="stack-sm">
+    <div class="field"><label class="label" for="u-in">GitHub username</label><input class="input" id="u-in" placeholder="torvalds" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <p class="t-xs err" id="u-err" hidden>That doesn't look like a GitHub username.</p></div>
+    <div class="row" id="u-recent"></div>
+    <div class="dialog__foot"><button class="btn btn--primary" type="submit">Open shelf</button></div>
+  </form>
+</dialog>
+
+<!-- Backup and share -->
+<dialog class="float dialog" id="moredlg" aria-labelledby="m-t">
+  <form method="dialog"><button class="btn btn--ghost btn--icon-sm dialog__close" value="cancel" aria-label="Close"><svg class="ic"><use href="#i-x"/></svg></button></form>
+  <div class="dialog__head"><h2 class="dialog__title" id="m-t">Backup and share</h2><p class="muted" id="m-sum"></p></div>
+  <div class="field"><span class="label">Move to another device</span>
+    <div class="row"><button class="btn btn--outline btn--sm" id="m-export" type="button"><svg class="ic"><use href="#i-download"/></svg>Download backup</button>
+    <button class="btn btn--outline btn--sm" id="m-import" type="button"><svg class="ic"><use href="#i-upload"/></svg>Restore backup</button>
+    <input type="file" id="m-file" accept="application/json,.json" hidden></div>
+    <p class="t-xs muted">Restoring adds to what is here. Nothing is deleted.</p></div>
+  <div class="field"><label class="label" for="m-share">Share this shelf</label>
+    <div class="row nowrap"><input class="input" id="m-share" readonly><button class="btn btn--primary btn--sm" id="m-copy" type="button"><svg class="ic"><use href="#i-copy"/></svg>Copy</button></div>
+    <p class="t-xs muted">Friends see the same stars and shelves. Tags and notes stay private to your browser.</p></div>
 </dialog>
 
 <div class="toaster" aria-live="polite"><div class="toast" id="toast"><svg class="ic"><use href="#i-circle-check"/></svg><span id="toast-t">Done</span></div></div>
 
-<script src="categories.js?v=mx4opms0"></script>
-<script src="app.js?v=mx4opms0"></script>
+<script src="categories.js?v=r3"></script>
+<script src="core.js?v=r3"></script>
+<script src="ui.js?v=r3"></script>
+<script src="panels.js?v=r3"></script>
+<script src="app.js?v=r3"></script>
 </body>
 </html>

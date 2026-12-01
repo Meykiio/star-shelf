@@ -1,9 +1,17 @@
 # Star Shelf
 
-My GitHub stars, sorted into 8 shelves by the kind of work they help with.
+See anyone's GitHub stars sorted onto 10 shelves, tag them by project, and send them to Claude.
 
-- **Dashboard:** https://meykiio.github.io/star-shelf/: browse, tag stars by project, pick a few and send them to Claude.
+- **Dashboard:** https://meykiio.github.io/star-shelf/ shows my stars. Add `?user=<github-username>` (or use the switcher) to see anyone's.
 - **For AI agents:** [`STARS.md`](STARS.md) (readable) and [`stars.json`](stars.json) (structured). Rebuilt daily by a GitHub Action, so new stars appear automatically.
+
+## What the dashboard does
+
+- 10 shelves: Agent Skills & Prompts, AI Agents & Automation, AI Models & Infra, AI Media, UI & Design, Coding Tools & Starters, Dev Tools & Security, Data, Scraping & Research, Open-Source Apps, Learning & Inspiration.
+- Search, language filter, "maintained only", sort. Read a repo's README without leaving the page.
+- Tag repos by project, write notes, move a repo to another shelf. Saved in your browser; download a backup to move devices.
+- Pick several repos and send them to Claude (research, build, compare, video idea) or copy them as Markdown for any agent.
+- No account, no server: it reads public stars from the GitHub API (60 requests an hour per visitor).
 
 ## Add this to any CLAUDE.md / AGENTS.md
 
@@ -15,4 +23,4 @@ Pick the shelf that matches the task, prefer actively maintained repos, and read
 
 ## How it's sorted
 
-`categories.js` holds the shelves, their "use when" rules, and which repo goes where. Stars added later are auto-sorted by keyword and marked _(auto-sorted)_ until moved into `categories.js`.
+`categories.js` holds the shelves and their "use when" rules. My stars are hand-sorted there (`MAP`). Everyone else's, and my new stars, are auto-sorted by weighted keyword rules (`W`, about 75% agreement with the hand sort) and marked _(auto-sorted)_ in the catalog.

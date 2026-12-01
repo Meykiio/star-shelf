@@ -6,14 +6,13 @@ import vm from "node:vm";
 const USER = "Meykiio";
 const ctx = {};
 vm.runInNewContext(readFileSync(new URL("../categories.js", import.meta.url), "utf8"), ctx);
-const { CATS, MAP, RULES, LIST_SLUG } = ctx;
+const { CATS, MAP, OWNER_TAGS, LIST_SLUG, classify } = ctx;
 
 const fixed = {};
 for (const [c, list] of Object.entries(MAP)) for (const n of list.split(/\s+/).filter(Boolean)) fixed[n.toLowerCase()] = c;
-const guess = r => {
-  const hay = [r.full_name, r.description, (r.topics || []).join(" ")].join(" ");
-  return (RULES.find(([, re]) => re.test(hay)) || ["le"])[0];
-};
+const tagsOf = {};
+for (const [t, list] of Object.entries(OWNER_TAGS)) for (const n of list.split(/\s+/).filter(Boolean)) (tagsOf[n.toLowerCase()] ||= []).push(t);
+const guess = r => classify({ name: r.full_name, description: r.description, topics: r.topics });
 
 const headers = { Accept: "application/vnd.github.star+json", "User-Agent": "star-shelf" };
 if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
@@ -40,23 +39,24 @@ const repos = all.map(({ repo: r, starred_at }) => ({
   starred_at,
   archived: r.archived,
   license: r.license?.spdx_id || null,
+  tags: tagsOf[r.full_name.toLowerCase()] || [],
 }));
 
 const shelves = CATS.map(([id, name, use]) => ({
-  id, name, use, list_url: `https://github.com/stars/${USER}/lists/${LIST_SLUG[id]}`,
+  id, name, use, list_url: LIST_SLUG[id] ? `https://github.com/stars/${USER}/lists/${LIST_SLUG[id]}` : null,
   count: repos.filter(r => r.shelf === id).length,
 }));
 
 writeFileSync("stars.json", JSON.stringify({ user: USER, updated_at: new Date().toISOString(), total: repos.length, shelves, repos }, null, 1));
 
 const k = n => (n >= 1000 ? (n / 1000).toFixed(n >= 1e4 ? 0 : 1) + "k" : String(n));
-const line = r => `- [${r.name}](${r.url}) (★${k(r.stars)}${r.language ? ", " + r.language : ""}${r.archived ? ", archived" : ""}): ${r.description.replace(/\s+/g, " ") || "no description"}${r.auto ? " _(auto-sorted)_" : ""}`;
+const line = r => `- [${r.name}](${r.url}) (★${k(r.stars)}${r.language ? ", " + r.language : ""}${r.archived ? ", archived" : ""}): ${r.description.replace(/\s+/g, " ") || "no description"}${r.tags.length ? " `" + r.tags.join("` `") + "`" : ""}${r.auto ? " _(auto-sorted)_" : ""}`;
 
 let md = `# Sifeddine's starred repos: catalog for AI agents
 
 Updated ${new Date().toISOString().slice(0, 10)} · ${repos.length} repos · rebuilt daily from GitHub.
 
-**How to use this (agents):** before choosing a library, tool, template or approach, find the shelf that matches the task below and check its repos first. Prefer repos with recent activity. Read the repo's README before recommending it. Machine-readable version: \`stars.json\` in this repo.
+**How to use this (agents):** before choosing a library, tool, template or approach, find the shelf that matches the task below and check its repos first. Prefer repos with recent activity. Read the repo's README before recommending it. Repos tagged \`Digitized\` are built for Algeria (wilayas, couriers, local data). Machine-readable version: \`stars.json\` in this repo.
 
 ## Shelves
 
