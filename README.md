@@ -11,7 +11,17 @@ See anyone's GitHub stars sorted onto 10 shelves, tag them by project, and send 
 - Search, language filter, "maintained only", sort. Read a repo's README without leaving the page.
 - Tag repos by project, write notes, move a repo to another shelf. Saved in your browser; download a backup to move devices.
 - Pick several repos and send them to Claude (research, build, compare, video idea) or copy them as Markdown for any agent.
-- No account, no server: it reads public stars from the GitHub API (60 requests an hour per visitor).
+- No account, no server: it reads public stars from the GitHub API.
+
+## GitHub limits and the optional token
+
+Without a token GitHub allows 60 requests an hour per visitor, and each shelf loads its newest 1,000 stars. Shelves are cached for 30 minutes, and "Sync now" first asks GitHub if anything changed (a free check).
+
+For 5,000 requests an hour and all stars, add a token in **Settings**:
+
+1. [Create a fine-grained token](https://github.com/settings/personal-access-tokens/new).
+2. Repository access: **Public repositories**. Permissions: none. Expiration: 90 days.
+3. Paste it into Settings and save. It stays in your browser and is only sent to GitHub.
 
 ## Add this to any CLAUDE.md / AGENTS.md
 
