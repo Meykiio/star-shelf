@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star Shelf</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Star Shelf</h1>
+    <p id="sync" class="sync">Syncing with GitHub…</p>
+  </div>
+  <button id="resync" class="ghost" type="button">Sync now</button>
+</header>
+
+<section class="controls">
+  <input id="q" type="search" placeholder="Search name, description, topic, note" autocomplete="off">
+  <div class="views scroll" id="views"></div>
+  <div class="cats scroll" id="cats"></div>
+  <div class="tagbar scroll" id="tagbar"></div>
+  <a id="listlink" class="listlink" href="#" target="_blank" rel="noopener" hidden></a>
+</section>
+
+<section id="rediscover" class="rediscover" hidden>
+  <div class="rd-head"><h2>Forgotten gems</h2><button id="shuffle" class="ghost" type="button">Shuffle</button></div>
+  <div id="rdlist" class="rdlist"></div>
+</section>
+
+<main id="grid" class="grid" aria-live="polite"></main>
+<p id="empty" class="empty" hidden>Nothing matches. Clear the search or pick another shelf.</p>
+
+<aside id="tray" class="tray" hidden>
+  <div class="tray-row">
+    <strong id="tcount">0 picked</strong>
+    <button id="tclear" class="ghost" type="button">Clear</button>
+  </div>
+  <div class="tray-row wrap">
+    <label class="field">Project
+      <input id="tproj" list="projlist" placeholder="e.g. Dirbrk">
+      <datalist id="projlist"></datalist>
+    </label>
+    <label class="field">Ask Claude to
+      <select id="tmode">
+        <option value="research">Research them for my project</option>
+        <option value="build">Use them in my next build prompt</option>
+        <option value="compare">Compare and pick one</option>
+        <option value="content">Turn them into a video idea</option>
+      </select>
+    </label>
+  </div>
+  <div class="tray-row wrap">
+    <a id="tclaude" class="btn" href="#" target="_blank" rel="noopener">Open in Claude</a>
+    <button id="tcopy" class="btn alt" type="button">Copy prompt</button>
+    <button id="tlinks" class="btn alt" type="button">Copy links</button>
+    <a id="twa" class="btn alt" href="#" target="_blank" rel="noopener">Share on WhatsApp</a>
+    <button id="ttag" class="btn alt" type="button">Tag with project</button>
+  </div>
+</aside>
+
+<dialog id="dlg">
+  <form method="dialog" id="dform">
+    <h2 id="dname"></h2>
+    <p id="ddesc" class="muted"></p>
+    <label class="field">Shelf <select id="dcat"></select></label>
+    <label class="field">Tags (comma separated)<input id="dtags" placeholder="Dirbrk, Try, Content idea"></label>
+    <label class="field">Note to self<textarea id="dnote" rows="3" placeholder="Why I starred it, where it fits"></textarea></label>
+    <div class="tray-row"><button class="btn" value="save">Save</button><button class="ghost" value="cancel">Cancel</button></div>
+  </form>
+</dialog>
+
+<footer class="foot">
+  <details>
+    <summary>Backup and move your notes</summary>
+    <p class="muted">Tags and notes live in this browser. Copy them here to move them to your phone or another computer, then paste and import there.</p>
+    <textarea id="bk" rows="4"></textarea>
+    <div class="tray-row"><button id="bkcopy" class="btn alt" type="button">Copy backup</button><button id="bkload" class="btn alt" type="button">Import pasted backup</button></div>
+  </details>
+  <p class="muted">Stars load live from GitHub every time you open this page. <span id="toast" role="status"></span></p>
+</footer>
+
+<script src="categories.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
