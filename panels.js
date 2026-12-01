@@ -59,8 +59,9 @@ SS.loadReadme = async n => {
   const box = $("#d-readme-body");
   try {
     if (!readmes[n]) {
-      const r = await fetch(`https://api.github.com/repos/${n}/readme`, { headers: { Accept: "application/vnd.github.html+json" } });
-      if (!r.ok) throw new Error(r.status === 404 ? "This repo has no README." : r.status === 403 ? "GitHub's hourly limit is reached. Open it on GitHub instead." : "Could not load the README.");
+      const r = await SS.gh(`https://api.github.com/repos/${n}/readme`, "application/vnd.github.html+json");
+      if (r.status === 403 || r.status === 429) throw SS.limitError(r);
+      if (!r.ok) throw new Error(r.status === 404 ? "This repo has no README." : "Could not load the README.");
       readmes[n] = clean(await r.text(), n);
     }
     if (SS.openName === n) box.innerHTML = readmes[n];
@@ -121,11 +122,23 @@ SS.goUser = name => {
   SS.save("ss-recent", [clean, ...SS.load("ss-recent", []).filter(u => u.toLowerCase() !== clean.toLowerCase())].slice(0, 8));
   SS.switchUser(clean);
 };
-SS.openMore = () => {
+SS.openMore = (focusToken = false) => {
   const n = Object.keys(st.tags).length, m = Object.keys(st.notes).length;
   $("#m-sum").textContent = `${n} tagged repo${n === 1 ? "" : "s"} and ${m} note${m === 1 ? "" : "s"} saved in this browser for @${SS.USER}.`;
   $("#m-share").value = location.origin + location.pathname + "?user=" + encodeURIComponent(SS.USER);
+  SS.tokenUi();
   $("#moredlg").showModal();
+  if (focusToken) setTimeout(() => $("#m-token").focus(), 60);
+};
+SS.tokenUi = () => {
+  const on = !!SS.token();
+  $("#m-token-state").textContent = on ? "Connected: 5,000 requests an hour, all stars load." : "Not connected: 60 requests an hour and the newest 1,000 stars per person.";
+  $("#m-token").value = ""; $("#m-token").placeholder = on ? "Token saved. Paste a new one to replace it" : "github_pat_…";
+  $("#m-token-off").hidden = !on; $("#m-token-err").hidden = true;
+};
+SS.saveToken = () => {
+  if (!SS.setToken($("#m-token").value)) { $("#m-token-err").hidden = false; return; }
+  SS.tokenUi(); $("#moredlg").close(); SS.toast("GitHub connected"); SS.sync();
 };
 SS.download = () => {
   const blob = new Blob([JSON.stringify(SS.exportData(), null, 2)], { type: "application/json" });

@@ -55,7 +55,9 @@ function who() {
 }
 SS.renderSync = () => {
   const s = SS.status, t = s.at ? ` · ${new Date(s.at).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}` : "";
-  $("#sync").innerHTML = s.state === "ok" ? `<span class="pulse" aria-hidden="true"></span><b class="num">${SS.repos.length}</b>&nbsp;stars, synced${t}` : esc(s.text);
+  const cap = s.capped ? ` <button class="linkbtn" type="button" data-token>Newest 1,000 only. Load all</button>` : "";
+  $("#sync").innerHTML = (s.state === "ok" ? `<span class="pulse" aria-hidden="true"></span><span><b class="num">${SS.repos.length}</b>&nbsp;stars, synced${t}</span>` : `<span>${esc(s.text)}.</span>`)
+    + (s.limit ? ` <button class="linkbtn" type="button" data-token>Add a free token</button>` : cap);
   $("#sync").dataset.state = s.state;
 };
 
@@ -124,6 +126,7 @@ SS.render = () => {
     : q ? `No repo matches "${q}" here.` : st.lang || st.fresh ? "No repo matches these filters." : SS.view === "new" ? "Nothing starred in the last two weeks." : "This list is empty for now.";
   $("#clear-q").hidden = !(q || st.lang || st.fresh);
   $("#empty-switch").hidden = !missing;
+  $("#empty-token").hidden = !(SS.status.limit && !SS.repos.length);
   $("#selbar").hidden = !SS.selected.size; $("#sel-n").textContent = SS.selected.size;
   SS.segState("#layout", st.layout, "layout");
 };

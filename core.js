@@ -68,30 +68,52 @@ SS.status = { state: "loading", text: "Loading stars…" };
 const fromApi = s => ({ name: s.repo.full_name, url: s.repo.html_url, description: s.repo.description || "", language: s.repo.language, stars: s.repo.stargazers_count,
   pushed_at: s.repo.pushed_at, starred_at: s.starred_at, archived: s.repo.archived, topics: s.repo.topics || [], license: s.repo.license?.spdx_id || null, homepage: s.repo.homepage || "" });
 const strip = r => { const { _auto, ...rest } = r; return rest; };
+/* ---------- GitHub access: 60 requests/hour free, 5,000 with the visitor's own token ---------- */
+SS.token = () => load("ss-token", "");
+SS.setToken = t => { t = (t || "").trim(); if (t && !/^(gh[pousr]_|github_pat_)[A-Za-z0-9_]{20,}$/.test(t)) return false; t ? save("ss-token", t) : localStorage.removeItem("ss-token"); return true; };
+SS.gh = (url, accept = "application/vnd.github+json", extra = {}) => {
+  const headers = { Accept: accept, ...extra }; if (SS.token()) headers.Authorization = "Bearer " + SS.token();
+  return fetch(url, { headers });
+};
+const limitError = r => {
+  const reset = +r.headers.get("x-ratelimit-reset"), at = reset ? new Date(reset * 1000).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) : "";
+  return Object.assign(new Error(SS.token() ? `GitHub limit reached${at ? ", resets at " + at : ""}` : `GitHub's free limit (60 requests an hour) is used up${at ? ", it resets at " + at : ""}. Add a free token to get 5,000`), { code: "limit" });
+};
+SS.limitError = limitError;
+
+const FRESH_MIN = 30, PAGES = () => SS.token() ? 40 : 10;
 SS.boot = async () => {
   const cached = load(CACHE, null);
-  if (cached?.repos?.length) { SS.repos = cached.repos.map(strip); SS.status = { state: "ok", text: `${cached.repos.length} stars`, at: cached.at }; SS.render(); }
+  if (cached?.repos?.length) { SS.repos = cached.repos.map(strip); SS.status = { state: "ok", text: `${cached.repos.length} stars`, at: cached.at, capped: cached.capped }; SS.render(); }
   else if (SS.isOwner) {
     try { const r = await fetch("stars.json", { cache: "no-store" }); if (r.ok) { const j = await r.json(); SS.repos = j.repos.map(strip); SS.render(); } } catch {}
   }
-  SS.sync();
+  if (!cached?.at || Date.now() - cached.at > FRESH_MIN * 6e4) SS.sync(); else SS.renderSync?.();
 };
 SS.sync = async () => {
   SS.status = { ...SS.status, state: "syncing", text: "Syncing with GitHub…" }; SS.renderSync?.();
+  const cached = load(CACHE, null), url = p => `https://api.github.com/users/${encodeURIComponent(USER)}/starred?per_page=100&page=${p}`;
   try {
-    let all = [];
-    for (let p = 1; p <= 30; p++) {
-      const r = await fetch(`https://api.github.com/users/${encodeURIComponent(USER)}/starred?per_page=100&page=${p}`, { headers: { Accept: "application/vnd.github.star+json" } });
+    let all = [], etag = null, capped = false;
+    for (let p = 1; p <= PAGES(); p++) {
+      // Page 1 is asked "only if changed": an unchanged answer (304) costs nothing against the limit.
+      const r = await SS.gh(url(p), "application/vnd.github.star+json", p === 1 && cached?.etag && cached.repos?.length ? { "If-None-Match": cached.etag } : {});
+      if (p === 1 && r.status === 304) { all = null; break; }
       if (r.status === 404) throw Object.assign(new Error(`No GitHub user called ${USER}`), { code: 404 });
-      if (r.status === 403 || r.status === 429) throw new Error("GitHub's hourly limit is reached. Try again later");
+      if (r.status === 401) { SS.setToken(""); throw new Error("Your GitHub token was refused and has been removed"); }
+      if (r.status === 403 || r.status === 429) throw limitError(r);
       if (!r.ok) throw new Error("GitHub error " + r.status);
-      const j = await r.json(); all = all.concat(j); if (j.length < 100) break;
+      if (p === 1) etag = r.headers.get("etag");
+      const j = await r.json(); all = all.concat(j);
+      if (!cached?.repos?.length && !SS.isOwner) { SS.repos = all.map(fromApi); SS.render(); }
+      if (j.length < 100) break;
+      if (p === PAGES()) capped = true;
     }
-    SS.repos = all.map(fromApi);
-    save(CACHE, { at: Date.now(), repos: SS.repos.map(strip) });
-    SS.status = { state: "ok", text: `${SS.repos.length} stars`, at: Date.now() };
+    if (all) { SS.repos = all.map(fromApi); save(CACHE, { at: Date.now(), etag, capped, repos: SS.repos.map(strip) }); }
+    else save(CACHE, { ...cached, at: Date.now() });
+    SS.status = { state: "ok", text: `${SS.repos.length} stars`, at: Date.now(), capped: all ? capped : cached.capped };
   } catch (e) {
-    SS.status = { state: e.code === 404 ? "missing" : "error", text: e.message, at: SS.status.at };
+    SS.status = { state: e.code === 404 ? "missing" : "error", limit: e.code === "limit", text: e.message, at: SS.status.at, capped: SS.status.capped };
   }
   SS.render();
 };

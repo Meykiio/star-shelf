@@ -332,3 +332,6 @@ tr[data-n]:focus-visible, .rcard:focus-visible { outline: 2px solid var(--ccp-pr
 .toggle[aria-pressed="true"] .ic { color: var(--ccp-primary); }
 @media (max-width: 639.98px) { .filters { display: grid; grid-template-columns: 1fr 1fr; } .filters .select { max-width: none; width: 100%; } .filters__end { grid-column: 1 / -1; } .filters__end .select { width: 100%; } .filters .toggle { width: 100%; } }
 .filters .toggle { height: 2.5rem; }
+
+.linkbtn { border: 0; padding: 0; background: none; font: inherit; color: var(--ccp-brand-blue); text-decoration: underline; cursor: pointer; }
+.sync { flex-wrap: wrap; }

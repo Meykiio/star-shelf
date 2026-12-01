@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=r3">
+<link rel="stylesheet" href="style.css?v=r4">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -94,7 +94,7 @@
         <button class="seg__item" type="button" role="radio" aria-checked="false" data-theme="dark" aria-label="Dark"><svg class="ic"><use href="#i-moon"/></svg></button>
         <button class="seg__item" type="button" role="radio" aria-checked="true" data-theme="system" aria-label="Device"><svg class="ic"><use href="#i-monitor"/></svg></button>
       </div>
-      <button class="btn btn--ghost btn--icon" id="more" type="button" aria-label="Backup and share" title="Backup and share"><svg class="ic ic-md"><use href="#i-settings"/></svg></button>
+      <button class="btn btn--ghost btn--icon" id="more" type="button" aria-label="Settings" title="Settings"><svg class="ic ic-md"><use href="#i-settings"/></svg></button>
     </div>
   </header>
 
@@ -146,7 +146,8 @@
       <p class="banner__title" id="empty-h">Nothing here</p>
       <p class="t-sm muted" id="empty-t">Try another word or clear the search.</p>
       <div class="row"><button class="btn btn--outline btn--sm" id="clear-q" type="button">Clear search and filters</button>
-      <button class="btn btn--primary btn--sm" id="empty-switch" type="button" hidden>Try another username</button></div>
+      <button class="btn btn--primary btn--sm" id="empty-token" type="button" hidden>Add a free GitHub token</button>
+      <button class="btn btn--outline btn--sm" id="empty-switch" type="button" hidden>Try another username</button></div>
     </div>
   </main>
 </div>
@@ -223,7 +224,12 @@
 <!-- Backup and share -->
 <dialog class="float dialog" id="moredlg" aria-labelledby="m-t">
   <form method="dialog"><button class="btn btn--ghost btn--icon-sm dialog__close" value="cancel" aria-label="Close"><svg class="ic"><use href="#i-x"/></svg></button></form>
-  <div class="dialog__head"><h2 class="dialog__title" id="m-t">Backup and share</h2><p class="muted" id="m-sum"></p></div>
+  <div class="dialog__head"><h2 class="dialog__title" id="m-t">Settings</h2><p class="muted" id="m-sum"></p></div>
+  <div class="field"><label class="label" for="m-token">GitHub access</label>
+    <p class="t-sm" id="m-token-state"></p>
+    <div class="row nowrap"><input class="input" id="m-token" type="password" autocomplete="off" spellcheck="false"><button class="btn btn--primary btn--sm" id="m-token-save" type="button">Save</button></div>
+    <p class="t-xs err" id="m-token-err" hidden>That doesn't look like a GitHub token.</p>
+    <p class="t-xs muted">Free and takes a minute: <a class="link" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">create a fine-grained token</a>, keep the default "Public repositories" access, no permissions needed, then paste it here. It stays in this browser and is only sent to GitHub. <button class="linkbtn" id="m-token-off" type="button" hidden>Remove token</button></p></div>
   <div class="field"><span class="label">Move to another device</span>
     <div class="row"><button class="btn btn--outline btn--sm" id="m-export" type="button"><svg class="ic"><use href="#i-download"/></svg>Download backup</button>
     <button class="btn btn--outline btn--sm" id="m-import" type="button"><svg class="ic"><use href="#i-upload"/></svg>Restore backup</button>
@@ -236,10 +242,10 @@
 
 <div class="toaster" aria-live="polite"><div class="toast" id="toast"><svg class="ic"><use href="#i-circle-check"/></svg><span id="toast-t">Done</span></div></div>
 
-<script src="categories.js?v=r3"></script>
-<script src="core.js?v=r3"></script>
-<script src="ui.js?v=r3"></script>
-<script src="panels.js?v=r3"></script>
-<script src="app.js?v=r3"></script>
+<script src="categories.js?v=r4"></script>
+<script src="core.js?v=r4"></script>
+<script src="ui.js?v=r4"></script>
+<script src="panels.js?v=r4"></script>
+<script src="app.js?v=r4"></script>
 </body>
 </html>
