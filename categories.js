@@ -110,6 +110,6 @@ g.RULES = [
 ];
 
 // GitHub list slug for each shelf (github.com/stars/Meykiio/lists/<slug>)
-g.LIST_SLUG = { sk: "agent-skills-prompts", ag: "ai-agents", ui: "ui-design", bd: "ai-coding-app-builders",
-  ce: "video-clipping", dz: "business-apps-open-source", rd: "scraping-research", le: "learning-lists" };
+g.LIST_SLUG = { sk: "skills-prompts", ag: "agents-automation", ui: "ui-design", bd: "build-stack-qa",
+  ce: "content-engine", dz: "digitized-dz", rd: "research-data", le: "learn-explore" };
 })(typeof window !== "undefined" ? window : globalThis);
