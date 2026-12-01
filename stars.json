@@ -1,20 +1,20 @@
 {
  "user": "Meykiio",
- "updated_at": "2026-12-01T12:21:07.312Z",
+ "updated_at": "2026-12-01T12:23:29.727Z",
  "total": 341,
  "shelves": [
   {
    "id": "sk",
    "name": "Skills & Prompts",
    "use": "Setting up Claude Code or any agent: skills, CLAUDE.md files, prompt packs, agent personas.",
-   "list_url": "https://github.com/stars/Meykiio/lists/agent-skills-prompts",
+   "list_url": "https://github.com/stars/Meykiio/lists/skills-prompts",
    "count": 25
   },
   {
    "id": "ag",
    "name": "Agents & Automation",
    "use": "Building agents: frameworks, MCP servers, browser and computer use, workflow automation.",
-   "list_url": "https://github.com/stars/Meykiio/lists/ai-agents",
+   "list_url": "https://github.com/stars/Meykiio/lists/agents-automation",
    "count": 52
   },
   {
@@ -28,35 +28,35 @@
    "id": "bd",
    "name": "Build Stack & QA",
    "use": "Starting or shipping a project: starters, coding agents, dev tools, analytics, testing, security audits.",
-   "list_url": "https://github.com/stars/Meykiio/lists/ai-coding-app-builders",
+   "list_url": "https://github.com/stars/Meykiio/lists/build-stack-qa",
    "count": 69
   },
   {
    "id": "ce",
    "name": "Content Engine",
    "use": "Making content: video editing and clipping, motion graphics in code, TTS and voice, AI image/video/music models.",
-   "list_url": "https://github.com/stars/Meykiio/lists/video-clipping",
+   "list_url": "https://github.com/stars/Meykiio/lists/content-engine",
    "count": 62
   },
   {
    "id": "dz",
    "name": "Digitized DZ",
    "use": "Algerian projects: Algerian shipping, geo and payment repos, plus open-source business apps to rebuild for Algeria.",
-   "list_url": "https://github.com/stars/Meykiio/lists/business-apps-open-source",
+   "list_url": "https://github.com/stars/Meykiio/lists/digitized-dz",
    "count": 25
   },
   {
    "id": "rd",
    "name": "Research & Data",
    "use": "Gathering information: scrapers, crawlers, deep research agents, PDF/OCR/Markdown parsing, data cleaning.",
-   "list_url": "https://github.com/stars/Meykiio/lists/scraping-research",
+   "list_url": "https://github.com/stars/Meykiio/lists/research-data",
    "count": 20
   },
   {
    "id": "le",
    "name": "Learn & Explore",
    "use": "Learning or inspiration: courses, system design, awesome lists, trading experiments, side curiosities.",
-   "list_url": "https://github.com/stars/Meykiio/lists/learning-lists",
+   "list_url": "https://github.com/stars/Meykiio/lists/learn-explore",
    "count": 48
   }
  ],
@@ -83,7 +83,7 @@
    "description": "Keep your coding agent up to date with the latest web best practices",
    "topics": [],
    "language": "TypeScript",
-   "stars": 12153,
+   "stars": 12154,
    "pushed_at": "2026-12-01T11:39:49Z",
    "starred_at": "2026-12-01T02:42:48Z",
    "archived": false,
@@ -161,7 +161,7 @@
     "whisper"
    ],
    "language": "Python",
-   "stars": 13243,
+   "stars": 13246,
    "pushed_at": "2026-12-01T09:15:30Z",
    "starred_at": "2026-12-01T02:41:17Z",
    "archived": false,
@@ -196,7 +196,7 @@
     "whatsapp-bot"
    ],
    "language": "TypeScript",
-   "stars": 5813,
+   "stars": 5816,
    "pushed_at": "2026-12-01T11:55:47Z",
    "starred_at": "2026-12-01T02:39:57Z",
    "archived": false,
@@ -252,7 +252,7 @@
     "privacy-manifest"
    ],
    "language": "Shell",
-   "stars": 10008,
+   "stars": 10009,
    "pushed_at": "2026-12-01T11:30:54Z",
    "starred_at": "2026-12-01T02:37:28Z",
    "archived": false,
@@ -287,7 +287,7 @@
     "youtube-shorts"
    ],
    "language": "Python",
-   "stars": 19917,
+   "stars": 19918,
    "pushed_at": "2026-12-01T11:58:28Z",
    "starred_at": "2026-12-01T02:36:49Z",
    "archived": false,
@@ -570,7 +570,7 @@
     "video-generation"
    ],
    "language": "HTML",
-   "stars": 2486,
+   "stars": 2487,
    "pushed_at": "2026-11-18T06:14:33Z",
    "starred_at": "2026-11-26T00:51:20Z",
    "archived": false,
@@ -927,7 +927,7 @@
    ],
    "language": "TypeScript",
    "stars": 5670,
-   "pushed_at": "2026-12-01T12:20:04Z",
+   "pushed_at": "2026-12-01T12:21:09Z",
    "starred_at": "2026-11-23T16:47:18Z",
    "archived": false,
    "license": "NOASSERTION"
@@ -975,7 +975,7 @@
     "webgl"
    ],
    "language": "JavaScript",
-   "stars": 23474,
+   "stars": 23475,
    "pushed_at": "2026-11-26T09:48:06Z",
    "starred_at": "2026-11-22T16:13:58Z",
    "archived": false,
@@ -1267,8 +1267,8 @@
     "video-generation"
    ],
    "language": "TypeScript",
-   "stars": 18032,
-   "pushed_at": "2026-12-01T12:04:21Z",
+   "stars": 18033,
+   "pushed_at": "2026-12-01T12:22:47Z",
    "starred_at": "2026-11-21T02:28:43Z",
    "archived": false,
    "license": "Apache-2.0"
@@ -1381,7 +1381,7 @@
     "web-security"
    ],
    "language": "Python",
-   "stars": 30942,
+   "stars": 30944,
    "pushed_at": "2026-12-01T04:35:35Z",
    "starred_at": "2026-11-18T16:59:55Z",
    "archived": false,
@@ -1409,7 +1409,7 @@
     "webapp"
    ],
    "language": "Python",
-   "stars": 379913,
+   "stars": 379914,
    "pushed_at": "2026-09-15T01:10:09Z",
    "starred_at": "2026-11-18T16:28:10Z",
    "archived": false,
@@ -1640,7 +1640,7 @@
     "typescript"
    ],
    "language": "TypeScript",
-   "stars": 29603,
+   "stars": 29604,
    "pushed_at": "2026-12-01T12:16:59Z",
    "starred_at": "2026-11-09T17:42:15Z",
    "archived": false,
@@ -1656,7 +1656,7 @@
     "agent-skills"
    ],
    "language": "Python",
-   "stars": 203032,
+   "stars": 203033,
    "pushed_at": "2026-11-16T14:22:50Z",
    "starred_at": "2026-11-09T17:41:34Z",
    "archived": false,
@@ -1670,7 +1670,7 @@
    "description": "An open source design system that's fully customizable and agent ready",
    "topics": [],
    "language": "TypeScript",
-   "stars": 34231,
+   "stars": 34233,
    "pushed_at": "2026-12-01T12:20:33Z",
    "starred_at": "2026-11-09T17:41:20Z",
    "archived": false,
@@ -1851,7 +1851,7 @@
    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
    "topics": [],
    "language": "JavaScript",
-   "stars": 80908,
+   "stars": 80910,
    "pushed_at": "2026-09-14T19:29:02Z",
    "starred_at": "2026-11-06T17:35:18Z",
    "archived": false,
@@ -1865,7 +1865,7 @@
    "description": "iOS 26 Liquid Glass for the web",
    "topics": [],
    "language": "TypeScript",
-   "stars": 1015,
+   "stars": 1016,
    "pushed_at": "2026-12-01T05:52:15Z",
    "starred_at": "2026-11-06T14:03:50Z",
    "archived": false,
@@ -2609,7 +2609,7 @@
     "typescript"
    ],
    "language": "TypeScript",
-   "stars": 485515,
+   "stars": 485516,
    "pushed_at": "2026-12-01T12:18:55Z",
    "starred_at": "2026-10-07T01:44:53Z",
    "archived": false,
@@ -2977,7 +2977,7 @@
     "visualization"
    ],
    "language": "JavaScript",
-   "stars": 102012,
+   "stars": 102013,
    "pushed_at": "2026-12-01T03:18:14Z",
    "starred_at": "2026-09-21T16:34:27Z",
    "archived": false,
@@ -3415,7 +3415,7 @@
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
    "topics": [],
    "language": "Shell",
-   "stars": 336788,
+   "stars": 336791,
    "pushed_at": "2026-11-30T22:42:24Z",
    "starred_at": "2026-09-01T13:54:00Z",
    "archived": false,
@@ -3492,7 +3492,7 @@
     "youtube"
    ],
    "language": "Python",
-   "stars": 78614,
+   "stars": 78616,
    "pushed_at": "2026-12-01T06:40:45Z",
    "starred_at": "2026-08-31T02:49:52Z",
    "archived": false,
@@ -3506,7 +3506,7 @@
    "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
    "topics": [],
    "language": "TypeScript",
-   "stars": 60897,
+   "stars": 60900,
    "pushed_at": "2026-12-01T11:24:11Z",
    "starred_at": "2026-08-31T02:49:30Z",
    "archived": false,
@@ -3739,7 +3739,7 @@
    ],
    "language": "Python",
    "stars": 41273,
-   "pushed_at": "2026-12-01T12:20:59Z",
+   "pushed_at": "2026-12-01T12:23:12Z",
    "starred_at": "2026-08-22T02:15:12Z",
    "archived": false,
    "license": "NOASSERTION"
@@ -3845,7 +3845,7 @@
     "spec-driven"
    ],
    "language": "Python",
-   "stars": 153242,
+   "stars": 153243,
    "pushed_at": "2026-11-30T23:19:46Z",
    "starred_at": "2026-08-16T02:35:33Z",
    "archived": false,
@@ -3879,7 +3879,7 @@
    ],
    "language": "HTML",
    "stars": 41335,
-   "pushed_at": "2026-12-01T12:11:10Z",
+   "pushed_at": "2026-12-01T12:22:42Z",
    "starred_at": "2026-08-16T02:35:00Z",
    "archived": false,
    "license": "AGPL-3.0"
@@ -3903,7 +3903,7 @@
     "skills-sh"
    ],
    "language": "JavaScript",
-   "stars": 25497,
+   "stars": 25498,
    "pushed_at": "2026-12-01T11:42:30Z",
    "starred_at": "2026-08-16T02:34:09Z",
    "archived": false,
@@ -3991,7 +3991,7 @@
     "video-production"
    ],
    "language": "Python",
-   "stars": 84792,
+   "stars": 84793,
    "pushed_at": "2026-11-16T06:55:27Z",
    "starred_at": "2026-08-12T02:26:06Z",
    "archived": false,
@@ -4119,7 +4119,7 @@
     "token-saver"
    ],
    "language": "TypeScript",
-   "stars": 91564,
+   "stars": 91566,
    "pushed_at": "2026-12-01T07:34:12Z",
    "starred_at": "2026-08-07T01:12:48Z",
    "archived": false,
@@ -4486,7 +4486,7 @@
     "video-generation"
    ],
    "language": "TypeScript",
-   "stars": 93760,
+   "stars": 93762,
    "pushed_at": "2026-12-01T12:07:51Z",
    "starred_at": "2026-06-23T02:55:13Z",
    "archived": false,
@@ -4890,7 +4890,7 @@
     "prompt-engineering"
    ],
    "language": "Python",
-   "stars": 59222,
+   "stars": 59224,
    "pushed_at": "2026-12-01T10:01:38Z",
    "starred_at": "2026-05-20T00:59:44Z",
    "archived": false,
@@ -5042,7 +5042,7 @@
     "rag"
    ],
    "language": "Python",
-   "stars": 146475,
+   "stars": 146476,
    "pushed_at": "2026-11-29T20:52:57Z",
    "starred_at": "2026-05-14T02:25:02Z",
    "archived": false,
@@ -5209,7 +5209,7 @@
    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
    "topics": [],
    "language": "Python",
-   "stars": 75333,
+   "stars": 75338,
    "pushed_at": "2026-11-30T19:39:03Z",
    "starred_at": "2026-04-25T23:18:50Z",
    "archived": false,
@@ -5278,8 +5278,8 @@
     "openai"
    ],
    "language": "Python",
-   "stars": 267419,
-   "pushed_at": "2026-12-01T12:19:34Z",
+   "stars": 267420,
+   "pushed_at": "2026-12-01T12:23:20Z",
    "starred_at": "2026-04-20T23:42:25Z",
    "archived": false,
    "license": "MIT"
@@ -5584,7 +5584,7 @@
    ],
    "language": "TypeScript",
    "stars": 25819,
-   "pushed_at": "2026-12-01T12:14:28Z",
+   "pushed_at": "2026-12-01T12:22:40Z",
    "starred_at": "2026-04-08T04:05:22Z",
    "archived": false,
    "license": "NOASSERTION"
@@ -5645,7 +5645,7 @@
     "typescript"
    ],
    "language": "TypeScript",
-   "stars": 29549,
+   "stars": 29550,
    "pushed_at": "2026-11-30T16:50:25Z",
    "starred_at": "2026-04-08T03:39:04Z",
    "archived": false,
@@ -5767,7 +5767,7 @@
     "qwen"
    ],
    "language": "Go",
-   "stars": 188713,
+   "stars": 188714,
    "pushed_at": "2026-12-01T07:00:13Z",
    "starred_at": "2026-04-07T01:42:09Z",
    "archived": false,
@@ -5974,7 +5974,7 @@
     "wifi-security"
    ],
    "language": "Rust",
-   "stars": 105729,
+   "stars": 105731,
    "pushed_at": "2026-12-01T12:18:55Z",
    "starred_at": "2026-03-17T05:04:48Z",
    "archived": false,
@@ -5988,7 +5988,7 @@
    "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
    "topics": [],
    "language": "Shell",
-   "stars": 172444,
+   "stars": 172445,
    "pushed_at": "2026-11-09T00:27:04Z",
    "starred_at": "2026-03-17T05:02:18Z",
    "archived": false,
@@ -6135,7 +6135,7 @@
     "superpowers"
    ],
    "language": "Shell",
-   "stars": 331297,
+   "stars": 331298,
    "pushed_at": "2026-11-28T05:13:56Z",
    "starred_at": "2026-02-26T04:31:32Z",
    "archived": false,
@@ -6946,7 +6946,7 @@
    ],
    "language": "TypeScript",
    "stars": 28173,
-   "pushed_at": "2026-12-01T12:16:23Z",
+   "pushed_at": "2026-12-01T12:23:13Z",
    "starred_at": "2025-07-26T01:36:58Z",
    "archived": false,
    "license": "MIT"
@@ -7000,7 +7000,7 @@
    ],
    "language": "TypeScript",
    "stars": 61750,
-   "pushed_at": "2026-12-01T12:21:04Z",
+   "pushed_at": "2026-12-01T12:21:36Z",
    "starred_at": "2025-07-26T01:33:28Z",
    "archived": false,
    "license": "NOASSERTION"
@@ -7439,7 +7439,7 @@
    "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
    "topics": [],
    "language": "TypeScript",
-   "stars": 157715,
+   "stars": 157716,
    "pushed_at": "2026-12-01T07:23:19Z",
    "starred_at": "2025-05-26T01:23:33Z",
    "archived": false,
@@ -7492,7 +7492,7 @@
    ],
    "language": "TypeScript",
    "stars": 86321,
-   "pushed_at": "2026-12-01T12:06:35Z",
+   "pushed_at": "2026-12-01T12:21:11Z",
    "starred_at": "2025-05-26T01:19:08Z",
    "archived": false,
    "license": "NOASSERTION"
@@ -7505,7 +7505,7 @@
    "description": "Anthropic's educational courses",
    "topics": [],
    "language": "Jupyter Notebook",
-   "stars": 23375,
+   "stars": 23377,
    "pushed_at": "2026-08-28T09:37:03Z",
    "starred_at": "2025-05-25T20:59:55Z",
    "archived": true,
@@ -7604,7 +7604,7 @@
     "tools"
    ],
    "language": "Python",
-   "stars": 119873,
+   "stars": 119875,
    "pushed_at": "2026-12-01T05:17:52Z",
    "starred_at": "2025-05-19T19:35:26Z",
    "archived": false,
@@ -7922,8 +7922,8 @@
     "vite"
    ],
    "language": "Rust",
-   "stars": 25840,
-   "pushed_at": "2026-12-01T12:20:57Z",
+   "stars": 25841,
+   "pushed_at": "2026-12-01T12:22:43Z",
    "starred_at": "2025-05-05T15:14:51Z",
    "archived": false,
    "license": "NOASSERTION"
@@ -8242,7 +8242,7 @@
    ],
    "language": "TypeScript",
    "stars": 212712,
-   "pushed_at": "2026-12-01T12:20:49Z",
+   "pushed_at": "2026-12-01T12:23:26Z",
    "starred_at": "2025-03-18T04:11:23Z",
    "archived": false,
    "license": "NOASSERTION"
