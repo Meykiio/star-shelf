@@ -1,6 +1,6 @@
 # Sifeddine's starred repos: catalog for AI agents
 
-Updated 2026-12-11 · 351 repos · rebuilt daily from GitHub.
+Updated 2026-12-12 · 351 repos · rebuilt daily from GitHub.
 
 **How to use this (agents):** before choosing a library, tool, template or approach, find the shelf that matches the task below and check its repos first. Prefer repos with recent activity. Read the repo's README before recommending it. Repos tagged `Digitized` are built for Algeria (wilayas, couriers, local data). Machine-readable version: `stars.json` in this repo.
 
@@ -24,17 +24,17 @@ Updated 2026-12-11 · 351 repos · rebuilt daily from GitHub.
 
 _Use when: Setting up Claude Code, Codex or any agent: skills, CLAUDE.md files, system prompts, prompt packs._
 
-- [mattpocock/skills](https://github.com/mattpocock/skills) (★345k, Shell): Skills for Real Engineers. Straight from my .agents directory.
-- [obra/superpowers](https://github.com/obra/superpowers) (★336k, Shell): An agentic skills framework & software development methodology that works.
-- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) (★240k): A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
+- [mattpocock/skills](https://github.com/mattpocock/skills) (★346k, Shell): Skills for Real Engineers. Straight from my .agents directory.
+- [obra/superpowers](https://github.com/obra/superpowers) (★337k, Shell): An agentic skills framework & software development methodology that works.
+- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) (★241k): A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
 - [anthropics/skills](https://github.com/anthropics/skills) (★207k, Python): Public repository for Agent Skills
 - [f/prompts.chat](https://github.com/f/prompts.chat) (★180k, MDX): f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
 - [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) (★174k, Shell): A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
 - [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) (★145k): FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) (★124k, JavaScript): Production-grade engineering skills for AI coding agents.
-- [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) (★74k, Python): Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.
+- [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) (★75k, Python): Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (★66k, JavaScript): Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
-- [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) (★60k, Python): Academic Research Skills for Claude Code: research → write → review → revise → finalize
+- [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) (★61k, Python): Academic Research Skills for Claude Code: research → write → review → revise → finalize
 - [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) (★38k): A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
 - [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) (★38k, Python): Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork
 - [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) (★20k): A skill file for removing AI tells from prose
@@ -74,14 +74,14 @@ _Use when: Building or running agents: agent frameworks, MCP, browser and comput
 - [mindsdb/mindshub](https://github.com/mindsdb/mindshub) (★40k, Makefile): The unified workspace where open-source models get things done for you.
 - [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) (★39k, TypeScript): The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol
 - [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) (★34k, Python): Open Source AI Platform - AI Chat with advanced features that works with every LLM
-- [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) (★32k, Python): The batteries-included agent harness.
 - [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) (★32k, TypeScript): Open-source Grok Bot alternative with a virtual machine that bots can use
+- [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) (★32k, Python): The batteries-included agent harness.
 - [openai/openai-agents-python](https://github.com/openai/openai-agents-python) (★31k, Python): A lightweight, powerful framework for multi-agent workflows
 - [simstudioai/sim](https://github.com/simstudioai/sim) (★30k, TypeScript): Sim translates company workflows into background agents. It automates the business processes best suited for AI agents.
 - [alibaba/page-agent](https://github.com/alibaba/page-agent) (★30k, TypeScript): JavaScript in-page GUI agent. Control web interfaces with natural language.
 - [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) (★29k, Rust): Computer use CLI for AI agents
 - [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek) (★28k, Python): Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.
-- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) (★27k, JavaScript): The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
+- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) (★28k, JavaScript): The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
 - [activepieces/activepieces](https://github.com/activepieces/activepieces) (★26k, TypeScript): AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents
 - [different-ai/openwork](https://github.com/different-ai/openwork) (★25k, TypeScript): The open-source alternative to Claude Cowork (powered by opencode)
 - [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) (★23k, TypeScript): AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
@@ -96,11 +96,11 @@ _Use when: Building or running agents: agent frameworks, MCP, browser and comput
 - [superdesigndev/treg](https://github.com/superdesigndev/treg) (★11k, Python): OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
 - [withastro/flue](https://github.com/withastro/flue) (★8.7k, TypeScript): The sandbox agent framework.
 - [bytedance/flowgram.ai](https://github.com/bytedance/flowgram.ai) (★8.6k, TypeScript): FlowGram is an extensible workflow development framework with built-in canvas, form, variable, and materials that helps developers build AI workflow platforms faster and simpler.
-- [n8n-io/nod](https://github.com/n8n-io/nod) (★7.4k, TypeScript): Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
+- [n8n-io/nod](https://github.com/n8n-io/nod) (★7.5k, TypeScript): Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
 - [Anil-matcha/suparagent](https://github.com/Anil-matcha/suparagent) (★7.3k, Python): Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instructions, memory, routines, their own isolated computer, and your approval before they act.
 - [CopilotKit/OpenDots](https://github.com/CopilotKit/OpenDots) (★6.9k, TypeScript): Your always-on AI coworkers that move between text, calls, and Slack.
+- [simplexai-labs/linger](https://github.com/simplexai-labs/linger) (★6.7k, TypeScript): Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.
 - [CopilotKit/openfuse](https://github.com/CopilotKit/openfuse) (★6.7k, TypeScript): A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI.
-- [simplexai-labs/linger](https://github.com/simplexai-labs/linger) (★6.6k, TypeScript): Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.
 - [WeaveMindAI/weft](https://github.com/WeaveMindAI/weft) (★2.0k, Rust): A programming language for AI orchestrations
 - [WW-AI-Lab/openclaw-office](https://github.com/WW-AI-Lab/openclaw-office) (★649, TypeScript): OpenClaw Multi-Agent 系统的可视化监控与 Skills 开发平台。将 AI 聊天机器人进化为可编程的 Skills 系统——创建、开发、调试和部署可复用的技能，搭配实时虚拟办公室仪表盘监控 Agent 协作。
 - [Intervo/Intervo](https://github.com/Intervo/Intervo) (★393, JavaScript): Open Source AI Voice Platform
@@ -141,8 +141,8 @@ _Use when: Making content: video editing and clipping, motion graphics in code, 
 - [siddharthvaddem/openscreen](https://github.com/siddharthvaddem/openscreen) (★40k, TypeScript, archived): Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio.
 - [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) (★39k, JavaScript): Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.
 - [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) (★34k, Python): SOTA Open Source TTS
+- [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) (★29k, JavaScript): A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
 - [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) (★29k, Python): SoTA open-source TTS
-- [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) (★28k, JavaScript): A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
 - [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) (★27k, TypeScript): AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export. _(auto-sorted)_
 - [CapSoftware/Cap](https://github.com/CapSoftware/Cap) (★26k, Rust): Open source Loom alternative. Beautiful, shareable screen recordings.
 - [latent-spaces/brag](https://github.com/latent-spaces/brag) (★24k, Python): You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command. _(auto-sorted)_
@@ -166,16 +166,16 @@ _Use when: Making content: video editing and clipping, motion graphics in code, 
 - [fspecii/ace-step-ui](https://github.com/fspecii/ace-step-ui) (★5.3k, JavaScript): 🎵 The Ultimate Open Source Suno Alternative - Professional UI for ACE-Step 1.5 AI Music Generation. Free, local, unlimited. Stop paying for Suno!
 - [wquguru/cicada](https://github.com/wquguru/cicada) (★4.5k, Swift): 知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.
 - [alyssaxuu/motionity](https://github.com/alyssaxuu/motionity) (★4.2k, JavaScript): The web-based motion graphics editor for everyone 📽 _(auto-sorted)_
-- [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) (★4.0k, TypeScript): Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion.
+- [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) (★4.1k, TypeScript): Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion.
 - [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion) (★3.6k, JavaScript): 让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.
 - [MisoLabsAI/MisoTTS](https://github.com/MisoLabsAI/MisoTTS) (★3.3k, Python): Miso TTS is an 8 billion, highly emotive text-to-speech model
 - [CristianOlivera1/openvid](https://github.com/CristianOlivera1/openvid) (★3.1k, TypeScript): Create professional demos and 3D mockups in seconds, directly in your browser
 - [MeiGen-AI/MultiTalk](https://github.com/MeiGen-AI/MultiTalk) (★3.0k, Python): [NeurIPS 2025] Let Them Talk: Audio-Driven Multi-Person Conversational Video Generation
-- [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) (★2.9k, JavaScript): 56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.
+- [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) (★3.0k, JavaScript): 56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) (★1.8k, TypeScript): Cinematic launch films and motion design from code, directed by your coding agent.
 - [kurbaitaev/ghost-editor](https://github.com/kurbaitaev/ghost-editor) (★1.3k, Python): Open-source AI video editor for Claude Code. Raw talking-head take in, finished reel out. 19 styles.
-- [AgriciDaniel/claude-shorts](https://github.com/AgriciDaniel/claude-shorts) (★801, Python): Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping
-- [staryone/motlab](https://github.com/staryone/motlab) (★719, JavaScript): Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your references.
+- [AgriciDaniel/claude-shorts](https://github.com/AgriciDaniel/claude-shorts) (★811, Python): Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping
+- [staryone/motlab](https://github.com/staryone/motlab) (★726, JavaScript): Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your references.
 - [SamurAIGPT/Vibe-Workflow](https://github.com/SamurAIGPT/Vibe-Workflow) (★656, JavaScript): Free, open-source alternative to Weavy AI, Krea Nodes, Freepik Spaces & FloraFauna AI — node-based AI workflow builder for generative image & video pipelines
 - [kamilstanuch/Autocrop-vertical](https://github.com/kamilstanuch/Autocrop-vertical) (★483, Python): Smart video converter using YOLOv8 and FFmpeg to convert horizontal video to vertical 9:16 format for social media.
 - [Yuan-ManX/open-motion](https://github.com/Yuan-ManX/open-motion) (★268, TypeScript): OpenMotion: The AI-Native Motion Design Platform, Redefining AI-Native Animation and Design. 🕹️
@@ -186,11 +186,11 @@ _Use when: Making content: video editing and clipping, motion graphics in code, 
 _Use when: Building interfaces: React components, animation, icons, maps, 3D on the web, design tools and design skills._
 
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (★163k, Python): An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) (★139k): A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (★128k, JavaScript): Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) (★140k): A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (★129k, JavaScript): Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
 - [mrdoob/three.js](https://github.com/mrdoob/three.js) (★121k, JavaScript): JavaScript 3D Library.
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) (★112k, TypeScript): The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
-- [tt-a1i/archify](https://github.com/tt-a1i/archify) (★108k, JavaScript): Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+- [tt-a1i/archify](https://github.com/tt-a1i/archify) (★109k, JavaScript): Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 - [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) (★99k, TypeScript): A utility-first CSS framework for rapid UI development.
 - [juliangarnier/anime](https://github.com/juliangarnier/anime) (★76k, JavaScript): JavaScript animation engine _(auto-sorted)_
 - [Nutlope/hallmark](https://github.com/Nutlope/hallmark) (★70k, CSS): Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
@@ -214,7 +214,7 @@ _Use when: Building interfaces: React components, animation, icons, maps, 3D on 
 - [maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js) (★12k, TypeScript): MapLibre GL JS - Interactive vector tile maps in the browser
 - [pmndrs/use-gesture](https://github.com/pmndrs/use-gesture) (★9.6k, TypeScript): 👇Bread n butter utility for component-tied mouse/touch gestures in React and Vanilla Javascript.
 - [webstudio-is/webstudio](https://github.com/webstudio-is/webstudio) (★9.2k, TypeScript): Open source website builder and Webflow alternative. Webstudio is an advanced visual builder that connects to any headless CMS, supports all CSS properties, and can be hosted anywhere, including with us.
-- [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) (★9.1k, HTML): A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
+- [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) (★9.2k, HTML): A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
 - [PixiEditor/PixiEditor](https://github.com/PixiEditor/PixiEditor) (★8.2k, C#): PixiEditor is a Universal Editor for all your 2D needs
 - [plasmicapp/plasmic](https://github.com/plasmicapp/plasmic) (★7.2k, TypeScript): Visual builder for React. Build apps, websites, and content. Integrate with your codebase.
 - [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) (★6.3k, JavaScript): An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.
@@ -251,7 +251,7 @@ _Use when: Starting or writing a project: coding agents, AI app builders, boiler
 - [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus) (★40k, Rust): Fullstack app framework for web, desktop, and mobile.
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) (★30k, TypeScript): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.
 - [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable) (★29k, TypeScript): 🔥 Clone and recreate any website as a modern React app in seconds
-- [voideditor/void](https://github.com/voideditor/void) (★29k, TypeScript, archived): no description
+- [voideditor/void](https://github.com/voideditor/void) (★29k, TypeScript): no description
 - [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) (★28k, TypeScript): Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.
 - [RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code) (★24k, TypeScript, archived): Roo Code gives you a whole dev team of AI agents in your code editor.
 - [dyad-sh/dyad](https://github.com/dyad-sh/dyad) (★23k, TypeScript): Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it!
@@ -266,7 +266,7 @@ _Use when: Starting or writing a project: coding agents, AI app builders, boiler
 - [ixartz/SaaS-Boilerplate](https://github.com/ixartz/SaaS-Boilerplate) (★7.5k, TypeScript): 🚀🎉📚 SaaS Boilerplate built with Next.js + Tailwind CSS + Shadcn UI + TypeScript. ⚡️ Full-stack React application with Auth, Multi-tenancy, Roles & Permissions, i18n, Landing Page, DB, Logging, Testing
 - [ethanniser/NextFaster](https://github.com/ethanniser/NextFaster) (★4.9k, TypeScript): A highly performant e-commerce template using Next.js
 - [convex/chef](https://github.com/convex/chef) (★4.6k, TypeScript): The only AI app builder that knows backend
-- [opensourcepos/opensourcepos](https://github.com/opensourcepos/opensourcepos) (★4.5k, PHP): Open Source Point of Sale is a web based point of sale application written in PHP using CodeIgniter framework. It uses MySQL as the data back end and has a Bootstrap 3 based user interface. If you like this project, please give it a star! Doing so helps maintain Popular OSS status for the project. _(auto-sorted)_
+- [opensourcepos/opensourcepos](https://github.com/opensourcepos/opensourcepos) (★4.6k, PHP): Open Source Point of Sale is a web based point of sale application written in PHP using CodeIgniter framework. It uses MySQL as the data back end and has a Bootstrap 3 based user interface. If you like this project, please give it a star! Doing so helps maintain Popular OSS status for the project. _(auto-sorted)_
 - [kunchenguid/gnhf](https://github.com/kunchenguid/gnhf) (★4.3k, TypeScript): Before I go to bed, I tell my agents: good night, have fun
 - [vercel/kirimase](https://github.com/vercel/kirimase) (★2.8k, TypeScript): Build full-stack Next.js apps, incredibly fast
 - [EinGuterWaran/awesome-opensource-boilerplates](https://github.com/EinGuterWaran/awesome-opensource-boilerplates) (★2.0k): A curated list of production-ready and free SaaS boilerplates and starter templates. Build your next software-as-a-service project with battle-tested open source foundations.
@@ -281,11 +281,11 @@ _Use when: Starting or writing a project: coding agents, AI app builders, boiler
 
 _Use when: Shipping and protecting a project: testing, security audits, analytics, feature flags, CMS, APIs and SDKs._
 
-- [public-apis/public-apis](https://github.com/public-apis/public-apis) (★504k, Python): A collective list of free APIs
+- [public-apis/public-apis](https://github.com/public-apis/public-apis) (★505k, Python): A collective list of free APIs
 - [morluto/rea](https://github.com/morluto/rea) (★497k, TypeScript): Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
 - [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) (★211k, Markdown): Free domain registration and practical DNS learning resources for everyone.
-- [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) (★122k, Python): Hunt down social media accounts by username across social networks
-- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) (★85k, JavaScript): A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+- [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) (★123k, Python): Hunt down social media accounts by username across social networks
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) (★86k, JavaScript): A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 - [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) (★83k, Python): ALL IN ONE Hacking Tool For Hackers
 - [usestrix/strix](https://github.com/usestrix/strix) (★80k, Python): Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
 - [strapi/strapi](https://github.com/strapi/strapi) (★74k, TypeScript): 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.
@@ -308,7 +308,7 @@ _Use when: Shipping and protecting a project: testing, security audits, analytic
 - [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) (★12k, Python): claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
 - [OWASP/wstg](https://github.com/OWASP/wstg) (★11k, CSS): The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.
 - [repowise-dev/repowise](https://github.com/repowise-dev/repowise) (★8.6k, Python): Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.
-- [sooryathejas/METATRON](https://github.com/sooryathejas/METATRON) (★4.3k, Python): AI-powered penetration testing assistant using local LLM on linux (Parrot OS)
+- [sooryathejas/METATRON](https://github.com/sooryathejas/METATRON) (★4.4k, Python): AI-powered penetration testing assistant using local LLM on linux (Parrot OS)
 - [Az0x7/vulnerability-Checklist](https://github.com/Az0x7/vulnerability-Checklist) (★3.7k): This repository contain a lot of web and api vulnerability checklist , a lot of vulnerability ideas and tips from twitter
 - [textbee/textbee](https://github.com/textbee/textbee) (★3.4k, TypeScript): Open-source SMS gateway. Turn your Android phone into an SMS API: send and receive SMS from your apps over REST and webhooks. Self-hostable, with a free hosted plan.
 - [microsoft/maker.js](https://github.com/microsoft/maker.js) (★2.1k, TypeScript): 📐⚙ 2D vector line drawing and shape modeling for CNC and laser cutters.
@@ -321,7 +321,7 @@ _Use when: Shipping and protecting a project: testing, security audits, analytic
 
 _Use when: Gathering information: scrapers, crawlers, deep research agents, PDF, OCR and Markdown parsing, datasets._
 
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) (★219k, TypeScript): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) (★220k, TypeScript): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) (★201k, Python): Python tool for converting files and office documents to Markdown.
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) (★120k, Python): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 - [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) (★109k, Python): 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
@@ -349,7 +349,7 @@ _Use when: Gathering information: scrapers, crawlers, deep research agents, PDF,
 
 _Use when: Ready-made apps to use or rebuild: ERP, CRM, invoicing, chat, meetings, delivery, gym, file sharing._
 
-- [localsend/localsend](https://github.com/localsend/localsend) (★103k, Dart): An open-source cross-platform alternative to AirDrop
+- [localsend/localsend](https://github.com/localsend/localsend) (★104k, Dart): An open-source cross-platform alternative to AirDrop
 - [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) (★99k, TypeScript): #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere
 - [twentyhq/twenty](https://github.com/twentyhq/twenty) (★62k, TypeScript): The open alternative to Salesforce, designed for AI.
 - [maybe-finance/maybe](https://github.com/maybe-finance/maybe) (★54k, Ruby, archived): The personal finance app for everyone
@@ -367,13 +367,13 @@ _Use when: Ready-made apps to use or rebuild: ERP, CRM, invoicing, chat, meeting
 - [ever-co/gauzy](https://github.com/ever-co/gauzy) (★8.9k, TypeScript): Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co _(auto-sorted)_
 - [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) (★5.7k, TypeScript): Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD.
 - [pretix/pretix](https://github.com/pretix/pretix) (★2.6k, Python): Ticket shop application for conferences, festivals, concerts, tech events, shows, exhibitions, workshops, barcamps, etc.
-- [krishhgg/Insomnia](https://github.com/krishhgg/Insomnia) (★2.2k, Swift): A macOS menu bar app that safely keeps your MacBook awake with the lid closed, for timed agent sessions.
+- [krishhgg/Insomnia](https://github.com/krishhgg/Insomnia) (★2.3k, Swift): A macOS menu bar app that safely keeps your MacBook awake with the lid closed, for timed agent sessions.
 - [Dinesh-Sowndar/flutter_billing_app](https://github.com/Dinesh-Sowndar/flutter_billing_app) (★1.7k, Dart): no description
 - [howardchung/watchparty](https://github.com/howardchung/watchparty) (★1.3k, TypeScript): WatchParty: Watch anything together in-sync with your friends
 - [TheChance101/beep-beep](https://github.com/TheChance101/beep-beep) (★762, Kotlin): no description
 - [mayerbalintdev/GYM-One](https://github.com/mayerbalintdev/GYM-One) (★224, PHP): GYM One is an open-source, free gym management software designed to optimize the operations of fitness centers, personal trainers, and sports clubs.
 - [NearbyShops/Nearby-Shops-Android-app](https://github.com/NearbyShops/Nearby-Shops-Android-app) (★182, Java): Open Source food delivery and local shopping app !
-- [potlakai/nus-desktop](https://github.com/potlakai/nus-desktop) (★126, JavaScript): Nus Desktop: a local-first semester organizer that runs on your own AI. Reads your syllabi, maps every deadline, and proposes changes you approve first.
+- [potlakai/nus-desktop](https://github.com/potlakai/nus-desktop) (★130, JavaScript): Nus Desktop: a local-first semester organizer that runs on your own AI. Reads your syllabi, maps every deadline, and proposes changes you approve first.
 - [offfahad/uber-clone](https://github.com/offfahad/uber-clone) (★82, Dart): A cross-platform ride-sharing app with user, driver, and admin panels using Flutter and Firebase. Integrated Google Maps, Geolocator, and Geofire for location tracking and push notifications.
 - [emmanuelchucks/react-native-uber-clone](https://github.com/emmanuelchucks/react-native-uber-clone) (★66, TypeScript): Uber clone built with React Native, Expo
 - [rush33/food-delivery](https://github.com/rush33/food-delivery) (★33, JavaScript): A fullstack food delivery app with restaurant dashboard and driver app made using react native and firebase.
@@ -386,10 +386,10 @@ _Use when: Ready-made apps to use or rebuild: ERP, CRM, invoicing, chat, meeting
 _Use when: Learning or browsing: courses, system design, awesome lists, trading experiments, curiosities._
 
 - [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) (★569k, Markdown): Master programming by recreating your favorite technologies from scratch.
-- [sindresorhus/awesome](https://github.com/sindresorhus/awesome) (★551k): 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]
+- [sindresorhus/awesome](https://github.com/sindresorhus/awesome) (★552k): 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]
 - [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) (★380k, Python): Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.
-- [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (★345k): A list of Free Software network services and web applications which can be hosted on your own servers
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) (★339k, Python): The definitive list that answers "I want to do X in Python, which tool should I use?"
+- [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (★346k): A list of Free Software network services and web applications which can be hosted on your own servers
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) (★340k, Python): The definitive list that answers "I want to do X in Python, which tool should I use?"
 - [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) (★291k, Python): Curated list of project-based tutorials
 - [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) (★148k, Python): 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
 - [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) (★145k, HTML): A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
